@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" role="img" aria-label="Most Used Languages">
-  <title>Most Used Languages: Swift 65.75%, Python 12.81%, JavaScript 7.71%, Dart 6.41%, TypeScript 4.34%, Shell 2.98%</title>
+  <title>Most Used Languages: Swift 65.78%, Python 12.80%, JavaScript 7.70%, Dart 6.40%, TypeScript 4.34%, Shell 2.97%</title>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
     .header { font-size: 18px; font-weight: 600; fill: #F85D7F; }
@@ -8,17 +8,17 @@
   <defs><clipPath id="bar"><rect width="250" height="8" rx="5"/></clipPath></defs>
   <rect width="300" height="165" rx="4.5" fill="#1F222E"/>
   <text x="25" y="35" class="header">Most Used Languages</text>
-  <g transform="translate(25, 55)" clip-path="url(#bar)"><rect x="0.00" width="164.38" height="8" fill="#F05138"/><rect x="164.38" width="32.02" height="8" fill="#3572A5"/><rect x="196.40" width="19.27" height="8" fill="#f1e05a"/><rect x="215.68" width="16.02" height="8" fill="#00B4AB"/><rect x="231.70" width="10.86" height="8" fill="#3178c6"/><rect x="242.56" width="7.44" height="8" fill="#89e051"/></g>
+  <g transform="translate(25, 55)" clip-path="url(#bar)"><rect x="0.00" width="164.45" height="8" fill="#F05138"/><rect x="164.45" width="32.00" height="8" fill="#3572A5"/><rect x="196.45" width="19.26" height="8" fill="#f1e05a"/><rect x="215.70" width="16.01" height="8" fill="#00B4AB"/><rect x="231.72" width="10.85" height="8" fill="#3178c6"/><rect x="242.57" width="7.43" height="8" fill="#89e051"/></g>
   <circle cx="30" cy="86" r="5" fill="#F05138"/>
-  <text x="40" y="90" class="lang">Swift 65.75%</text>
+  <text x="40" y="90" class="lang">Swift 65.78%</text>
   <circle cx="30" cy="111" r="5" fill="#3572A5"/>
-  <text x="40" y="115" class="lang">Python 12.81%</text>
+  <text x="40" y="115" class="lang">Python 12.80%</text>
   <circle cx="30" cy="136" r="5" fill="#f1e05a"/>
-  <text x="40" y="140" class="lang">JavaScript 7.71%</text>
+  <text x="40" y="140" class="lang">JavaScript 7.70%</text>
   <circle cx="180" cy="86" r="5" fill="#00B4AB"/>
-  <text x="190" y="90" class="lang">Dart 6.41%</text>
+  <text x="190" y="90" class="lang">Dart 6.40%</text>
   <circle cx="180" cy="111" r="5" fill="#3178c6"/>
   <text x="190" y="115" class="lang">TypeScript 4.34%</text>
   <circle cx="180" cy="136" r="5" fill="#89e051"/>
-  <text x="190" y="140" class="lang">Shell 2.98%</text>
+  <text x="190" y="140" class="lang">Shell 2.97%</text>
 </svg>
