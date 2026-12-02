@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" role="img" aria-label="Most Used Languages">
-  <title>Most Used Languages: Swift 65.84%, Python 12.79%, JavaScript 7.69%, Dart 6.37%, TypeScript 4.32%, Shell 2.99%</title>
+  <title>Most Used Languages: Swift 65.85%, Python 12.79%, JavaScript 7.69%, Dart 6.37%, TypeScript 4.32%, Shell 2.99%</title>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
     .header { font-size: 18px; font-weight: 600; fill: #F85D7F; }
@@ -8,9 +8,9 @@
   <defs><clipPath id="bar"><rect width="250" height="8" rx="5"/></clipPath></defs>
   <rect width="300" height="165" rx="4.5" fill="#1F222E"/>
   <text x="25" y="35" class="header">Most Used Languages</text>
-  <g transform="translate(25, 55)" clip-path="url(#bar)"><rect x="0.00" width="164.61" height="8" fill="#F05138"/><rect x="164.61" width="31.97" height="8" fill="#3572A5"/><rect x="196.58" width="19.22" height="8" fill="#f1e05a"/><rect x="215.79" width="15.93" height="8" fill="#00B4AB"/><rect x="231.72" width="10.80" height="8" fill="#3178c6"/><rect x="242.52" width="7.48" height="8" fill="#89e051"/></g>
+  <g transform="translate(25, 55)" clip-path="url(#bar)"><rect x="0.00" width="164.61" height="8" fill="#F05138"/><rect x="164.61" width="31.97" height="8" fill="#3572A5"/><rect x="196.58" width="19.21" height="8" fill="#f1e05a"/><rect x="215.79" width="15.93" height="8" fill="#00B4AB"/><rect x="231.72" width="10.80" height="8" fill="#3178c6"/><rect x="242.52" width="7.48" height="8" fill="#89e051"/></g>
   <circle cx="30" cy="86" r="5" fill="#F05138"/>
-  <text x="40" y="90" class="lang">Swift 65.84%</text>
+  <text x="40" y="90" class="lang">Swift 65.85%</text>
   <circle cx="30" cy="111" r="5" fill="#3572A5"/>
   <text x="40" y="115" class="lang">Python 12.79%</text>
   <circle cx="30" cy="136" r="5" fill="#f1e05a"/>
