@@ -26,7 +26,7 @@ Two apps I built and shipped under my own Apple developer account: one for iPhon
 ### SynoPosture · iPhone + Apple Watch
 
 <a href="https://apps.apple.com/us/app/synoposture/id6747050863">
-  <img src="./assets/apps/synoposture-card.svg" alt="SynoPosture, live on the App Store for iPhone and Apple Watch: 25 Hz AirPods motion stream, 8 languages, Swift 6 strict concurrency, 100 ms Live Activity updates" width="100%"/>
+  <img src="./assets/apps/synoposture-card.svg" alt="SynoPosture for iPhone and Apple Watch is on the App Store. It features 25 Hz AirPods motion tracking, eight languages, Swift 6 strict concurrency, and an ActivityKit posture countdown." width="100%"/>
 </a>
 
 **Neck strain builds quietly during long desk sessions. SynoPosture turns the motion sensors already inside your AirPods into a real-time posture coach**, and nudges you on your iPhone, Lock Screen, Dynamic Island, or with a haptic tap on your wrist when your head stays down too long.
@@ -53,7 +53,7 @@ Two apps I built and shipped under my own Apple developer account: one for iPhon
 - ⌚ **Apple Watch companion**: posture state syncs over a multi-channel WatchConnectivity pipeline, with 3-second cooldown flood protection on iPhone, 30–60-second freshness validation on Watch, a live on-Watch display, and haptic alerts.
 - 🩺 **Crash diagnosis**: traced a recurring crash on Apple Watch reachability flips and retired the real-time `sendMessage` channel in favor of deferred `updateApplicationContext` and `transferUserInfo` delivery.
 - ⚡ **Swift 6**: full strict-concurrency migration across all targets.
-- 🏝️ **Live Activities & Dynamic Island**: 100 ms update precision with background continuity.
+- 🏝️ **Live Activities** show the countdown to a posture alert on the Lock Screen and in the Dynamic Island.
 - ♿ **Accessibility in 8 languages**: end-to-end Apple HIG accessibility, including VoiceOver, Dynamic Type across the full range with adaptive layout switching, high contrast, button shapes, Reduce Motion, and custom accessibility actions, in English, Turkish, German, French, Spanish, Arabic, Japanese, and Korean.
 
 ### StratoSync · Apple Vision Pro

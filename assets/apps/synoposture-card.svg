@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
   <title id="title">SynoPosture is live on the App Store</title>
-  <desc id="desc">SynoPosture for iPhone and Apple Watch turns AirPods into a real-time posture coach: 25 Hz AirPods motion stream, eight languages, Swift 6 strict concurrency, and 100 ms Live Activity updates.</desc>
+  <desc id="desc">SynoPosture for iPhone and Apple Watch tracks AirPods motion at 25 Hz and supports eight languages. The app uses Swift 6 strict concurrency. ActivityKit displays the countdown to a posture alert.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
     .title { font-size: 58px; font-weight: 800; letter-spacing: -1.5px; fill: #fff; }
@@ -93,8 +93,8 @@
   <text x="400" y="314" class="stat">Swift 6</text>
   <text x="400" y="340" class="label" fill="#9FB4DC">strict concurrency</text>
   <line x1="542" y1="282" x2="542" y2="338" stroke="#fff" stroke-opacity=".10"/>
-  <text x="560" y="314" class="stat">100 ms</text>
-  <text x="560" y="340" class="label" fill="#9FB4DC">Live Activity updates</text>
+  <text x="560" y="314" class="stat">ActivityKit</text>
+  <text x="560" y="340" class="label" fill="#9FB4DC">posture countdown</text>
 
   <!-- Posture dial, mirroring the in-app dial -->
   <g opacity=".55" filter="url(#blur)">
