@@ -183,11 +183,16 @@ Platform and tooling bugs I have hit, reduced to a reproducible case, and report
 
 ## 📊 Detailed Metrics
 
-The badges show public projects where I recently made a commit, opened a pull request, or filed an issue. [See my merged pull requests across all years](https://github.com/search?q=author%3Adurul+is%3Apr+is%3Amerged+is%3Apublic+-user%3Adurul&type=pullrequests).
+<a href="https://github.com/search?q=author%3Adurul+is%3Apr+is%3Amerged+is%3Apublic+-user%3Adurul&amp;type=pullrequests">
+  <picture>
+    <source media="(max-width: 767px)" srcset="./github-merged-contributions-mobile.svg">
+    <img src="./github-merged-contributions.svg" alt="Merged Open Source Contributions" width="100%">
+  </picture>
+</a>
 
 <div align="center">
 
-<img src="./github-metrics.svg" alt="GitHub metrics, recent activity in external public repositories, and contributions calendar"/>
+<img src="./github-metrics.svg" alt="GitHub activity, repository statistics, and contributions calendar"/>
 
 </div>
 
