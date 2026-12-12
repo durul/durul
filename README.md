@@ -192,7 +192,7 @@ Platform and tooling bugs I have hit, reduced to a reproducible case, and report
 
 <div align="center">
 
-<img src="./github-metrics.svg" alt="GitHub activity, repository statistics, and contributions calendar"/>
+<img src="./github-metrics.svg" alt="GitHub activity, community, and repository statistics"/>
 
 </div>
 

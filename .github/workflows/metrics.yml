@@ -35,19 +35,7 @@ jobs:
 
           # Dark theme colors matching Streak Stats
           config_padding: 6%, 10%
-          
-          # Languages plugin
-          plugin_languages: yes
-          plugin_languages_analysis_timeout: 15
-          plugin_languages_categories: markup, programming
-          plugin_languages_colors: github
-          plugin_languages_limit: 8
-          plugin_languages_recent_categories: markup, programming
-          plugin_languages_recent_days: 14
-          plugin_languages_recent_load: 300
-          plugin_languages_sections: most-used
-          plugin_languages_threshold: 0%
-          
-          # Isocalendar plugin (contribution calendar)
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
+
+          # Languages and the contributions calendar are left out on purpose:
+          # the README already shows them through github-top-langs.svg,
+          # github-streak.svg and github-activity.svg.
