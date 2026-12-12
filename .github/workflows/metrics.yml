@@ -12,20 +12,51 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      GH_USER: durul
     steps:
+      # The metrics token can see private repos. Allow only public names in the badges.
+      - name: List public external repositories
+        id: public
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo 'repos<<EOF' >> "$GITHUB_OUTPUT"
+          gh api graphql --paginate -f login="$GH_USER" -f query='
+            query($login: String!, $endCursor: String) {
+              user(login: $login) {
+                repositoriesContributedTo(first: 100, after: $endCursor, privacy: PUBLIC,
+                  includeUserRepositories: false, contributionTypes: [COMMIT, PULL_REQUEST, ISSUE]) {
+                  pageInfo { hasNextPage endCursor }
+                  nodes { nameWithOwner }
+                }
+              }
+            }' --jq '.data.user.repositoriesContributedTo.nodes[].nameWithOwner | "+" + .' >> "$GITHUB_OUTPUT"
+          echo 'EOF' >> "$GITHUB_OUTPUT"
+
       - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
 
           # Options
-          user: durul
+          user: ${{ env.GH_USER }}
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: America/New_York
           config_display: large
           config_theme: dark
           extras_css: |
-            svg { background-color: #1F222E; }
+            svg.large { background-color: #1F222E; color: #D7DAE3; }
+            h1, h2, h3 { color: #79C0FF; }
+            footer { color: #A2A9B8; }
+            .organization.contributions { display: grid; grid-template-columns: repeat(2, 1fr); }
+            .organization.contribution {
+              align-items: center;
+              overflow-wrap: anywhere;
+              font-size: 14px;
+              padding: 4px;
+              border-color: #485166;
+            }
 
           # Dark theme colors matching Streak Stats
           config_padding: 6%, 10%
@@ -46,7 +77,14 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           
-          # Notable contributions
+          # Use one badge per repository, including projects owned by individuals.
           plugin_notable: yes
-          plugin_notable_from: organization
-          plugin_notable_types: commit
+          plugin_notable_from: all
+          plugin_notable_self: no
+          plugin_notable_repositories: yes
+          plugin_notable_types: commit, pull_request, issue
+          plugin_notable_skipped: |
+            @use.patterns
+            -**/*
+            -*/.*
+            ${{ steps.public.outputs.repos }}
