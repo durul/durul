@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" role="img" aria-label="Most Used Languages">
-  <title>Most Used Languages: Swift 66.40%, Python 13.00%, JavaScript 8.25%, Dart 5.66%, TypeScript 3.86%, Objective-C 2.84%</title>
+  <title>Most Used Languages: Swift 64.88%, Python 12.77%, JavaScript 8.06%, Dart 5.53%, Shell 4.99%, TypeScript 3.77%</title>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
     .header { font-size: 18px; font-weight: 600; fill: #F85D7F; }
@@ -8,17 +8,17 @@
   <defs><clipPath id="bar"><rect width="250" height="8" rx="5"/></clipPath></defs>
   <rect width="300" height="165" rx="4.5" fill="#1F222E"/>
   <text x="25" y="35" class="header">Most Used Languages</text>
-  <g transform="translate(25, 55)" clip-path="url(#bar)"><rect x="0.00" width="165.99" height="8" fill="#F05138"/><rect x="165.99" width="32.51" height="8" fill="#3572A5"/><rect x="198.50" width="20.62" height="8" fill="#f1e05a"/><rect x="219.12" width="14.14" height="8" fill="#00B4AB"/><rect x="233.26" width="9.65" height="8" fill="#3178c6"/><rect x="242.91" width="7.09" height="8" fill="#438eff"/></g>
+  <g transform="translate(25, 55)" clip-path="url(#bar)"><rect x="0.00" width="162.20" height="8" fill="#F05138"/><rect x="162.20" width="31.93" height="8" fill="#3572A5"/><rect x="194.13" width="20.15" height="8" fill="#f1e05a"/><rect x="214.28" width="13.82" height="8" fill="#00B4AB"/><rect x="228.10" width="12.48" height="8" fill="#89e051"/><rect x="240.58" width="9.42" height="8" fill="#3178c6"/></g>
   <circle cx="30" cy="86" r="5" fill="#F05138"/>
-  <text x="40" y="90" class="lang">Swift 66.40%</text>
+  <text x="40" y="90" class="lang">Swift 64.88%</text>
   <circle cx="30" cy="111" r="5" fill="#3572A5"/>
-  <text x="40" y="115" class="lang">Python 13.00%</text>
+  <text x="40" y="115" class="lang">Python 12.77%</text>
   <circle cx="30" cy="136" r="5" fill="#f1e05a"/>
-  <text x="40" y="140" class="lang">JavaScript 8.25%</text>
+  <text x="40" y="140" class="lang">JavaScript 8.06%</text>
   <circle cx="180" cy="86" r="5" fill="#00B4AB"/>
-  <text x="190" y="90" class="lang">Dart 5.66%</text>
-  <circle cx="180" cy="111" r="5" fill="#3178c6"/>
-  <text x="190" y="115" class="lang">TypeScript 3.86%</text>
-  <circle cx="180" cy="136" r="5" fill="#438eff"/>
-  <text x="190" y="140" class="lang">Objective-C 2.84%</text>
+  <text x="190" y="90" class="lang">Dart 5.53%</text>
+  <circle cx="180" cy="111" r="5" fill="#89e051"/>
+  <text x="190" y="115" class="lang">Shell 4.99%</text>
+  <circle cx="180" cy="136" r="5" fill="#3178c6"/>
+  <text x="190" y="140" class="lang">TypeScript 3.77%</text>
 </svg>
