@@ -26,9 +26,9 @@
   </g>
   <text x="247.5" y="81" class="stat">21</text>
   <text x="247.5" y="140" class="label" style="fill: #F85D7F; font-weight: 700">Current Streak</text>
-  <text x="247.5" y="165" class="range">Dec 11 - Dec 31</text>
+  <text x="247.5" y="165" class="range">Dec 11, 2026 - Dec 31, 2026</text>
 
   <text x="412.5" y="79" class="stat">26</text>
   <text x="412.5" y="115" class="label">Longest Streak</text>
-  <text x="412.5" y="145" class="range">May 15 - Jun 9</text>
+  <text x="412.5" y="145" class="range">May 15, 2026 - Jun 9, 2026</text>
 </svg>
